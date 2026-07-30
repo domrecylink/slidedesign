@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #101828; }
+  a { color: #0069A6; text-decoration: none; }
+  a:hover { color: #00528B; }
+</style>
+</helmet>
+
+<x-import component-from-global-scope="deck-stage" from="./deck-stage.js" width="1920" height="1080" hint-size="100%,100%">
+
+  <section data-label="01 Portada" data-screen-label="01 Portada" data-speaker-notes="Arquetipo 1 — Portada. Título grande, subtítulo, logo y banda de gradiente de marca." style="background:#FCFCFD; font-family:'Plus Jakarta Sans',sans-serif; color:#101828; display:flex; flex-direction:column; isolation:isolate;">
+    <div style="height:14px; background:linear-gradient(90deg,#00528B 0%,#0069A6 45%,#00A6A6 100%);"></div>
+    <div aria-hidden="true" style="position:absolute; right:150px; bottom:130px; z-index:-1; pointer-events:none; display:grid; grid-template-columns:repeat(3,46px); grid-template-rows:repeat(3,46px); gap:12px; transform:rotate(45deg);">
+      <div style="border:1.5px solid #0069A6;"></div>
+      <div style="border:1.5px solid #0069A6;"></div>
+      <div style="border:1.5px solid #0069A6;"></div>
+      <div style="border:1.5px solid #0069A6;"></div>
+      <div style="border:1.5px solid #0069A6;"></div>
+      <div style="border:1.5px solid #0069A6;"></div>
+      <div style="border:1.5px solid #0069A6;"></div>
+      <div style="border:1.5px solid #0069A6;"></div>
+      <div style="border:1.5px solid #0069A6;"></div>
+    </div>
+    <div style="flex:1; display:flex; flex-direction:column; justify-content:center; padding:0 120px 40px;">
+      <img src="./logo-recylink.png" alt="Recylink" style="width:300px; height:auto; display:block; margin-bottom:56px;">
+
+      <p style="margin:0 0 22px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#0069A6;">Arquetipo 01 · Portada</p>
+      <h1 style="margin:0; font-size:56px; font-weight:700; line-height:1.1; letter-spacing:-0.02em; max-width:1250px; text-wrap:pretty;">Título de la presentación en dos líneas como máximo</h1>
+      <p style="margin:28px 0 0; font-size:28px; font-weight:400; line-height:1.45; color:#475467; max-width:1000px;">Subtítulo descriptivo: contexto, equipo o período que cubre la presentación.</p>
+      <div style="margin-top:72px; display:flex; align-items:center; gap:24px;">
+        <div style="width:72px; height:4px; background:#0069A6; border-radius:2px;"></div>
+        <span style="font-size:24px; color:#475467;">Equipo · Mes 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="02 Divisor" data-screen-label="02 Divisor de sección" data-speaker-notes="Arquetipo 2 — Divisor de sección. Alto contraste, número grande y nombre de sección." style="background:#00528B; font-family:'Plus Jakarta Sans',sans-serif; color:#FCFCFD; display:flex; flex-direction:column; justify-content:center; padding:0 120px; isolation:isolate;">
+    <div aria-hidden="true" style="position:absolute; left:640px; top:50%; width:420px; height:420px; margin-top:-240px; border:1.5px solid #B3DFF5; opacity:0.2; transform:rotate(45deg); z-index:-1; pointer-events:none;"></div>
+    <div style="display:flex; align-items:flex-end; gap:80px;">
+      <span style="font-size:220px; font-weight:700; line-height:0.85; letter-spacing:-0.04em; color:#B3DFF5;">02</span>
+      <div style="padding-bottom:18px;">
+        <p style="margin:0 0 18px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#B3DFF5;">Sección</p>
+        <h2 style="margin:0; font-size:56px; font-weight:700; line-height:1.1; letter-spacing:-0.02em;">Nombre de la sección</h2>
+        <p style="margin:24px 0 0; font-size:24px; line-height:1.5; color:#B3DFF5; max-width:760px;">Una línea opcional que anticipa qué se cubre en esta sección.</p>
+      </div>
+    </div>
+    <div style="margin-top:96px; height:6px; width:420px; background:linear-gradient(90deg,#B3DFF5,#00A6A6); border-radius:3px;"></div>
+  </section>
+
+  <section data-label="03 Contenido" data-screen-label="03 Contenido" data-speaker-notes="Arquetipo 3 — Contenido. Título, bajada opcional y hasta cuatro bullets." style="background:#FCFCFD; font-family:'Plus Jakarta Sans',sans-serif; color:#101828; display:flex; flex-direction:column; padding:0; isolation:isolate;">
+    <div style="height:14px; background:linear-gradient(90deg,#00528B 0%,#0069A6 45%,#00A6A6 100%);"></div>
+    <div aria-hidden="true" style="position:absolute; right:118px; bottom:140px; width:150px; height:150px; border:1.5px solid #0069A6; opacity:0.2; transform:rotate(45deg); z-index:-1; pointer-events:none;"></div>
+    <div style="flex:1; display:flex; flex-direction:column; padding:86px 120px 80px;">
+    <p style="margin:0 0 18px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#0069A6;">Arquetipo 03 · Contenido</p>
+    <h2 style="margin:0; font-size:48px; font-weight:700; line-height:1.15; letter-spacing:-0.02em; max-width:1300px;">Título del slide de contenido</h2>
+    <p style="margin:20px 0 0; font-size:28px; line-height:1.45; color:#475467; max-width:1150px;">Bajada opcional de una sola línea para dar contexto al listado.</p>
+    <div style="margin-top:56px; display:flex; flex-direction:column; gap:28px; max-width:1400px;">
+      <div style="display:flex; align-items:flex-start; gap:20px;">
+        <div aria-hidden="true" style="width:12px; height:12px; background:#0069A6; transform:rotate(45deg); margin-top:13px; flex:none;"></div>
+        <p style="margin:0; font-size:24px; line-height:1.5; color:#101828;">Primer punto del listado, en una o dos líneas como máximo.</p>
+      </div>
+      <div style="display:flex; align-items:flex-start; gap:20px;">
+        <div aria-hidden="true" style="width:12px; height:12px; background:#0069A6; transform:rotate(45deg); margin-top:13px; flex:none;"></div>
+        <p style="margin:0; font-size:24px; line-height:1.5; color:#101828;">Segundo punto del listado, con la misma estructura gramatical.</p>
+      </div>
+      <div style="display:flex; align-items:flex-start; gap:20px;">
+        <div aria-hidden="true" style="width:12px; height:12px; background:#0069A6; transform:rotate(45deg); margin-top:13px; flex:none;"></div>
+        <p style="margin:0; font-size:24px; line-height:1.5; color:#101828;">Tercer punto del listado; cuatro es el máximo recomendado.</p>
+      </div>
+      <div style="display:flex; align-items:flex-start; gap:20px;">
+        <div aria-hidden="true" style="width:12px; height:12px; background:#0069A6; transform:rotate(45deg); margin-top:13px; flex:none;"></div>
+        <p style="margin:0; font-size:24px; line-height:1.5; color:#101828;">Cuarto punto del listado.</p>
+      </div>
+    </div>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center; border-top:1px solid #E4E7EC; padding-top:24px;">
+      <span style="font-size:20px; color:#475467;">{{ footerText }}</span>
+      <span style="font-size:20px; color:#475467;">03</span>
+    </div>
+    </div>
+  </section>
+
+  <section data-label="04 Dos columnas" data-screen-label="04 Dos columnas" data-speaker-notes="Arquetipo 4 — Dos columnas. Etiqueta a la izquierda, detalle a la derecha; se repite la fila." style="background:#FCFCFD; font-family:'Plus Jakarta Sans',sans-serif; color:#101828; display:flex; flex-direction:column; padding:0;">
+    <div style="height:14px; background:linear-gradient(90deg,#00528B 0%,#0069A6 45%,#00A6A6 100%);"></div>
+    <div style="flex:1; display:flex; flex-direction:column; padding:86px 120px 80px;">
+    <p style="margin:0 0 18px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#0069A6;">Arquetipo 04 · Dos columnas</p>
+    <h2 style="margin:0 0 56px; font-size:48px; font-weight:700; line-height:1.15; letter-spacing:-0.02em;">Título con detalle por fila</h2>
+    <div style="display:flex; flex-direction:column; gap:20px;">
+      <div style="display:grid; grid-template-columns:420px 1fr; gap:48px; align-items:start; background:#FFFFFF; border:1px solid #E4E7EC; border-radius:12px; padding:32px 36px;">
+        <span style="font-size:28px; font-weight:700; color:#0069A6;">Etiqueta o nombre</span>
+        <p style="margin:0; font-size:24px; line-height:1.5; color:#475467;">Detalle de la fila: descripción, alcance o responsable. Dos líneas como máximo para mantener el ritmo.</p>
+      </div>
+      <div style="display:grid; grid-template-columns:420px 1fr; gap:48px; align-items:start; background:#FFFFFF; border:1px solid #E4E7EC; border-radius:12px; padding:32px 36px;">
+        <span style="font-size:28px; font-weight:700; color:#0069A6;">Etiqueta o nombre</span>
+        <p style="margin:0; font-size:24px; line-height:1.5; color:#475467;">Detalle de la fila: descripción, alcance o responsable.</p>
+      </div>
+      <div style="display:grid; grid-template-columns:420px 1fr; gap:48px; align-items:start; background:#FFFFFF; border:1px solid #E4E7EC; border-radius:12px; padding:32px 36px;">
+        <span style="font-size:28px; font-weight:700; color:#0069A6;">Etiqueta o nombre</span>
+        <p style="margin:0; font-size:24px; line-height:1.5; color:#475467;">Detalle de la fila: descripción, alcance o responsable.</p>
+      </div>
+      <div style="display:grid; grid-template-columns:420px 1fr; gap:48px; align-items:start; background:#FFFFFF; border:1px solid #E4E7EC; border-radius:12px; padding:32px 36px;">
+        <span style="font-size:28px; font-weight:700; color:#0069A6;">Etiqueta o nombre</span>
+        <p style="margin:0; font-size:24px; line-height:1.5; color:#475467;">Detalle de la fila: descripción, alcance o responsable.</p>
+      </div>
+    </div>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center; border-top:1px solid #E4E7EC; padding-top:24px;">
+      <span style="font-size:20px; color:#475467;">{{ footerText }}</span>
+      <div aria-hidden="true" style="display:flex; align-items:center; gap:14px;">
+        <div style="width:10px; height:10px; border:1.5px solid #0069A6; transform:rotate(45deg);"></div>
+        <div style="width:10px; height:10px; border:1.5px solid #0069A6; transform:rotate(45deg);"></div>
+        <div style="width:10px; height:10px; border:1.5px solid #0069A6; transform:rotate(45deg);"></div>
+        <div style="width:10px; height:10px; border:1.5px solid #0069A6; transform:rotate(45deg);"></div>
+        <div style="width:10px; height:10px; border:1.5px solid #0069A6; transform:rotate(45deg);"></div>
+        <div style="width:10px; height:10px; border:1.5px solid #0069A6; transform:rotate(45deg);"></div>
+        <div style="width:10px; height:10px; border:1.5px solid #0069A6; transform:rotate(45deg);"></div>
+      </div>
+      <span style="font-size:20px; color:#475467;">04</span>
+    </div>
+    </div>
+  </section>
+
+  <section data-label="05 Destacado" data-screen-label="05 Destacado" data-speaker-notes="Arquetipo 5 — Destacado. Un solo dato o cita, centrado, sin nada más que compita." style="background:#B3DFF5; font-family:'Plus Jakarta Sans',sans-serif; color:#101828; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:0 200px; text-align:center; isolation:isolate;">
+    <div aria-hidden="true" style="position:absolute; left:110px; bottom:110px; width:170px; height:170px; border:1.5px solid #00528B; opacity:0.25; transform:rotate(45deg); z-index:-1; pointer-events:none;"></div>
+    <p style="margin:0 0 40px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#00528B;">Arquetipo 05 · Destacado</p>
+    <span style="font-size:180px; font-weight:700; line-height:1; letter-spacing:-0.04em; color:#00528B;">00%</span>
+    <p style="margin:36px 0 0; font-size:28px; line-height:1.45; color:#101828; max-width:1100px; text-wrap:pretty;">Frase que explica el dato en una línea, o la cita que se quiere destacar.</p>
+    <p style="margin:32px 0 0; font-size:24px; color:#475467;">Fuente o autor</p>
+  </section>
+
+  <section data-label="06 Cierre" data-screen-label="06 Cierre" data-speaker-notes="Arquetipo 6 — Cierre. Mensaje final, logo y datos de contacto." style="background:#101828; font-family:'Plus Jakarta Sans',sans-serif; color:#FCFCFD; display:flex; flex-direction:column; isolation:isolate;">
+    <div aria-hidden="true" style="position:absolute; right:170px; top:130px; z-index:-1; pointer-events:none; opacity:0.55; display:grid; grid-template-columns:repeat(3,46px); grid-template-rows:repeat(3,46px); gap:12px; transform:rotate(45deg);">
+      <div style="border:1.5px solid #B3DFF5;"></div>
+      <div style="border:1.5px solid #B3DFF5;"></div>
+      <div style="border:1.5px solid #B3DFF5;"></div>
+      <div style="border:1.5px solid #B3DFF5;"></div>
+      <div style="border:1.5px solid #B3DFF5;"></div>
+      <div style="border:1.5px solid #B3DFF5;"></div>
+      <div style="border:1.5px solid #B3DFF5;"></div>
+      <div style="border:1.5px solid #B3DFF5;"></div>
+      <div style="border:1.5px solid #B3DFF5;"></div>
+    </div>
+    <div style="flex:1; display:flex; flex-direction:column; justify-content:center; padding:0 120px;">
+      <p style="margin:0 0 24px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#B3DFF5;">Arquetipo 06 · Cierre</p>
+      <h2 style="margin:0; font-size:56px; font-weight:700; line-height:1.15; letter-spacing:-0.02em; max-width:1200px;">Mensaje final de una o dos líneas</h2>
+      <p style="margin:28px 0 0; font-size:28px; line-height:1.45; color:#98A2B3; max-width:900px;">Próximo paso, contacto o llamado a la acción para el equipo.</p>
+      <div style="margin-top:80px; display:inline-flex; align-self:flex-start; background:#FCFCFD; border-radius:12px; padding:22px 30px;">
+        <img src="./logo-recylink.png" alt="Recylink" style="width:280px; height:auto; display:block;">
+      </div>
+    </div>
+    <div style="height:14px; background:linear-gradient(90deg,#00528B 0%,#0069A6 45%,#00A6A6 100%);"></div>
+  </section>
+
+</x-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;footerText&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Recylink · 2026&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Marca&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      footerText: this.props.footerText ?? 'Recylink · 2026'
+    };
+  }
+}
+
+</script>
+</body>
+</html>
