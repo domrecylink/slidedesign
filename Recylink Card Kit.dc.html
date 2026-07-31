@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="./cards.js"></script>
+<style>
+  body { margin: 0; background: #101828; }
+  a { color: #0069A6; text-decoration: none; }
+  a:hover { color: #00528B; }
+</style>
+</helmet>
+
+<x-import component-from-global-scope="deck-stage" from="./deck-stage.js" width="1920" height="1080" hint-size="100%,100%">
+
+  <section data-label="01 Métrica" data-screen-label="Componente 01 · Métrica" data-speaker-notes="rec-metric — label arriba, número grande en brand, descripción abajo, mini rombo en trazo como acento. Atributos: label, value, unit, description." style="background:#FCFCFD; font-family:'Plus Jakarta Sans',sans-serif; color:#101828; display:flex; flex-direction:column; padding:0;">
+    <div style="height:14px; background:linear-gradient(90deg,#00528B 0%,#0069A6 45%,#00A6A6 100%);"></div>
+    <div style="flex:1; display:flex; flex-direction:column; padding:86px 120px 80px;">
+      <p style="margin:0 0 18px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#0069A6;">Componente 01 · Métrica</p>
+      <h2 style="margin:0; font-size:48px; font-weight:700; line-height:1.15; letter-spacing:-0.02em;">Un dato por tarjeta</h2>
+      <p style="margin:20px 0 0; font-size:28px; line-height:1.45; color:#475467; max-width:1150px;">Hasta cuatro por fila. El número manda; la descripción explica en una línea.</p>
+
+      <div style="margin-top:52px; display:grid; grid-template-columns:repeat(3,1fr); gap:28px;">
+        <rec-metric label="Volumen retirado" value="1.284" unit="m³" description="Acumulado del período en las 12 sucursales activas."></rec-metric>
+        <rec-metric label="Tasa de valorización" value="87" unit="%" description="Material que salió de la planta hacia reciclaje."></rec-metric>
+        <rec-metric label="Retiros coordinados" value="342" description="Sin unidad: el número queda solo cuando ya se entiende."></rec-metric>
+      </div>
+
+      <div style="margin-top:28px; display:grid; grid-template-columns:repeat(2,1fr); gap:28px;">
+        <rec-metric label="Superficie liberada" value="2.150" unit="m²" description="Espacio recuperado en patios y bodegas después del retiro."></rec-metric>
+        <rec-metric label="Tiempo de respuesta" value="3,4" unit="días" description="Promedio entre la solicitud del cliente y el retiro efectivo."></rec-metric>
+      </div>
+
+      <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center; border-top:1px solid #E4E7EC; padding-top:24px;">
+        <span style="font-size:20px; color:#475467;">{{ footerText }} · Card Kit</span>
+        <span style="font-size:20px; color:#475467;">01</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="02 Persona" data-screen-label="Componente 02 · Persona" data-speaker-notes="rec-person — rombo de 48px en brand claro con la inicial, nombre bold, rol secundario, divisor y texto de aporte. Atributos: name, role, initial, contribution." style="background:#FCFCFD; font-family:'Plus Jakarta Sans',sans-serif; color:#101828; display:flex; flex-direction:column; padding:0;">
+    <div style="height:14px; background:linear-gradient(90deg,#00528B 0%,#0069A6 45%,#00A6A6 100%);"></div>
+    <div style="flex:1; display:flex; flex-direction:column; padding:86px 120px 80px;">
+      <p style="margin:0 0 18px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#0069A6;">Componente 02 · Persona</p>
+      <h2 style="margin:0; font-size:48px; font-weight:700; line-height:1.15; letter-spacing:-0.02em;">Quién hace qué</h2>
+      <p style="margin:20px 0 0; font-size:28px; line-height:1.45; color:#475467; max-width:1150px;">La inicial reemplaza la foto: siempre parejo, nunca desactualizado.</p>
+
+      <div style="margin-top:52px; display:grid; grid-template-columns:repeat(3,1fr); gap:28px;">
+        <rec-person name="Nombre Apellido" role="Rol o cargo" contribution="Qué aporta esta persona al proyecto, en una o dos líneas."></rec-person>
+        <rec-person name="Nombre Apellido" role="Operaciones" contribution="Coordina retiros y valida el volumen declarado por sucursal."></rec-person>
+        <rec-person name="Nombre Apellido" role="Sostenibilidad" contribution="Consolida los indicadores del período y prepara el reporte."></rec-person>
+      </div>
+
+      <div style="margin-top:28px; display:grid; grid-template-columns:repeat(4,1fr); gap:28px;">
+        <rec-person name="Nombre Apellido" role="Comercial" contribution="Cuatro por fila también funciona."></rec-person>
+        <rec-person name="Nombre Apellido" role="Planta" contribution="El texto se acorta, la estructura no cambia."></rec-person>
+        <rec-person name="Nombre Apellido" role="Logística" contribution="Ruteo y capacidad de camiones."></rec-person>
+        <rec-person initial="R" name="Equipo Recylink" role="Contraparte" contribution="La inicial se puede forzar con initial=&quot;R&quot;."></rec-person>
+      </div>
+
+      <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center; border-top:1px solid #E4E7EC; padding-top:24px;">
+        <span style="font-size:20px; color:#475467;">{{ footerText }} · Card Kit</span>
+        <span style="font-size:20px; color:#475467;">02</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="03 Cita" data-screen-label="Componente 03 · Destacado / Cita" data-speaker-notes="rec-quote — barra vertical brand a la izquierda con radio 0 en ese lado, frase grande, atribución abajo. Atributos: text, attribution." style="background:#FCFCFD; font-family:'Plus Jakarta Sans',sans-serif; color:#101828; display:flex; flex-direction:column; padding:0;">
+    <div style="height:14px; background:linear-gradient(90deg,#00528B 0%,#0069A6 45%,#00A6A6 100%);"></div>
+    <div style="flex:1; display:flex; flex-direction:column; padding:86px 120px 80px;">
+      <p style="margin:0 0 18px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#0069A6;">Componente 03 · Destacado / Cita</p>
+      <h2 style="margin:0; font-size:48px; font-weight:700; line-height:1.15; letter-spacing:-0.02em;">La frase que se recuerda</h2>
+      <p style="margin:20px 0 0; font-size:28px; line-height:1.45; color:#475467; max-width:1150px;">Una o dos por slide como máximo. Sirve para citas y para conclusiones.</p>
+
+      <div style="margin-top:52px; display:flex; flex-direction:column; gap:28px;">
+        <rec-quote text="La frase que se quiere destacar, en una o dos líneas. Sin comillas: la barra de color ya marca que es una cita." attribution="Nombre Apellido · Cargo, Organización"></rec-quote>
+        <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:28px;">
+          <rec-quote text="También funciona a media columna, con una frase más corta." attribution="Nombre Apellido · Cargo"></rec-quote>
+          <rec-quote text="La atribución es opcional: sin ella queda como conclusión del equipo."></rec-quote>
+        </div>
+      </div>
+
+      <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center; border-top:1px solid #E4E7EC; padding-top:24px;">
+        <span style="font-size:20px; color:#475467;">{{ footerText }} · Card Kit</span>
+        <span style="font-size:20px; color:#475467;">03</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="04 Info" data-screen-label="Componente 04 · Info con ícono" data-speaker-notes="rec-info — rombo en trazo con ícono Feather en brand, título bold y cuerpo secundario. Atributos: icon, title, body. Íconos disponibles en window.RecCards.icons." style="background:#FCFCFD; font-family:'Plus Jakarta Sans',sans-serif; color:#101828; display:flex; flex-direction:column; padding:0;">
+    <div style="height:14px; background:linear-gradient(90deg,#00528B 0%,#0069A6 45%,#00A6A6 100%);"></div>
+    <div style="flex:1; display:flex; flex-direction:column; padding:86px 120px 80px;">
+      <p style="margin:0 0 18px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#0069A6;">Componente 04 · Info con ícono</p>
+      <h2 style="margin:0; font-size:48px; font-weight:700; line-height:1.15; letter-spacing:-0.02em;">Tres o seis ideas, mismo peso</h2>
+      <p style="margin:20px 0 0; font-size:28px; line-height:1.45; color:#475467; max-width:1150px;">El ícono ordena la lectura; el rombo en trazo lo sostiene sin pesar.</p>
+
+      <div style="margin-top:52px; display:grid; grid-template-columns:repeat(3,1fr); gap:28px;">
+        <rec-info icon="truck" title="Retiro programado" body="Se agenda por sucursal y queda trazado de punta a punta."></rec-info>
+        <rec-info icon="bar-chart-2" title="Reporte por período" body="Volumen en m³ y superficie en m², comparables mes a mes."></rec-info>
+        <rec-info icon="refresh-cw" title="Valorización" body="Cada material sale con destino declarado y verificable."></rec-info>
+      </div>
+
+      <div style="margin-top:28px; display:grid; grid-template-columns:repeat(3,1fr); gap:28px;">
+        <rec-info icon="target" title="Meta del período" body="Un objetivo por tarjeta, medible y con fecha."></rec-info>
+        <rec-info icon="users" title="Equipo asignado" body="Contraparte del cliente y equipo Recylink a cargo."></rec-info>
+        <rec-info icon="file-text" title="Respaldo documental" body="Certificados y guías de despacho asociados al retiro."></rec-info>
+      </div>
+
+      <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center; border-top:1px solid #E4E7EC; padding-top:24px;">
+        <span style="font-size:20px; color:#475467;">{{ footerText }} · Card Kit</span>
+        <span style="font-size:20px; color:#475467;">04</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="05 Antes → Después" data-screen-label="Componente 05 · Antes → Después" data-speaker-notes="rec-compare — panel Antes en gris #F9FAFB, panel Después en verde #D1FADF con texto #05603A, separados por flecha Feather en brand. Atributos: label, before, after, before-label, after-label." style="background:#FCFCFD; font-family:'Plus Jakarta Sans',sans-serif; color:#101828; display:flex; flex-direction:column; padding:0;">
+    <div style="height:14px; background:linear-gradient(90deg,#00528B 0%,#0069A6 45%,#00A6A6 100%);"></div>
+    <div style="flex:1; display:flex; flex-direction:column; padding:86px 120px 80px;">
+      <p style="margin:0 0 18px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#0069A6;">Componente 05 · Antes → Después</p>
+      <h2 style="margin:0; font-size:48px; font-weight:700; line-height:1.15; letter-spacing:-0.02em;">El cambio en una línea</h2>
+      <p style="margin:20px 0 0; font-size:28px; line-height:1.45; color:#475467; max-width:1150px;">El verde solo aparece en el panel de la derecha. Es el único uso del color de éxito.</p>
+
+      <div style="margin-top:52px; display:flex; flex-direction:column; gap:28px;">
+        <rec-compare label="Declaración de volumen" before="Planilla Excel por sucursal, consolidada a mano al cierre de mes." after="Un solo registro por retiro, consolidado automáticamente."></rec-compare>
+        <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:28px;">
+          <rec-compare before="Sin trazabilidad del destino final." after="Certificado por material y por retiro."></rec-compare>
+          <rec-compare before-label="2025" after-label="2026" before="68% de valorización." after="87% de valorización."></rec-compare>
+        </div>
+      </div>
+
+      <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center; border-top:1px solid #E4E7EC; padding-top:24px;">
+        <span style="font-size:20px; color:#475467;">{{ footerText }} · Card Kit</span>
+        <span style="font-size:20px; color:#475467;">05</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="06 Sección numerada" data-screen-label="Componente 06 · Sección numerada" data-speaker-notes="rec-section — rombo grande relleno en brand con el número en blanco, título al lado y subtítulo opcional. Único componente con rombo relleno pesado. Atributos: number, title, subtitle." style="background:#FCFCFD; font-family:'Plus Jakarta Sans',sans-serif; color:#101828; display:flex; flex-direction:column; padding:0;">
+    <div style="height:14px; background:linear-gradient(90deg,#00528B 0%,#0069A6 45%,#00A6A6 100%);"></div>
+    <div style="flex:1; display:flex; flex-direction:column; padding:86px 120px 80px;">
+      <p style="margin:0 0 18px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#0069A6;">Componente 06 · Sección numerada</p>
+      <h2 style="margin:0; font-size:48px; font-weight:700; line-height:1.15; letter-spacing:-0.02em;">Índice o pasos</h2>
+      <p style="margin:20px 0 0; font-size:28px; line-height:1.45; color:#475467; max-width:1150px;">Sirve de agenda al principio y de resumen al final. Numeración de dos dígitos.</p>
+
+      <div style="margin-top:52px; display:flex; flex-direction:column; gap:20px;">
+        <rec-section number="01" title="Diagnóstico" subtitle="Levantamiento de volúmenes y materiales por sucursal."></rec-section>
+        <rec-section number="02" title="Implementación" subtitle="Puesta en marcha de los retiros y capacitación al equipo."></rec-section>
+        <rec-section number="03" title="Medición" subtitle="Reporte mensual de m³, m² y tasa de valorización."></rec-section>
+      </div>
+
+      <div style="margin-top:28px; display:grid; grid-template-columns:repeat(2,1fr); gap:20px;">
+        <rec-section number="04" title="Sin subtítulo"></rec-section>
+        <rec-section number="05" title="A media columna" subtitle="También entra en dos columnas."></rec-section>
+      </div>
+
+      <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center; border-top:1px solid #E4E7EC; padding-top:24px;">
+        <span style="font-size:20px; color:#475467;">{{ footerText }} · Card Kit</span>
+        <span style="font-size:20px; color:#475467;">06</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="07 Comando" data-screen-label="Componente 07 · Bloque de comando" data-speaker-notes="rec-command — contenedor oscuro #101828, barra superior con mini rombo y label de contexto, cuerpo monoespaciado 16px. Prompt en #5DCAA5, flags en #85B7EB, comentarios en #667085. El contenido va como texto hijo; se le quita la indentación común." style="background:#FCFCFD; font-family:'Plus Jakarta Sans',sans-serif; color:#101828; display:flex; flex-direction:column; padding:0;">
+    <div style="height:14px; background:linear-gradient(90deg,#00528B 0%,#0069A6 45%,#00A6A6 100%);"></div>
+    <div style="flex:1; display:flex; flex-direction:column; padding:86px 120px 80px;">
+      <p style="margin:0 0 18px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#0069A6;">Componente 07 · Bloque de comando</p>
+      <h2 style="margin:0; font-size:48px; font-weight:700; line-height:1.15; letter-spacing:-0.02em;">Comandos y prompts</h2>
+      <p style="margin:20px 0 0; font-size:28px; line-height:1.45; color:#475467; max-width:1150px;">Lo único oscuro del kit. Tres colores: prompt, flags y comentarios.</p>
+
+      <div style="margin-top:52px; display:flex; flex-direction:column; gap:24px;">
+        <rec-command label="PowerShell · Claude Code">
+          # Levantar el kit de slides para revisarlo
+          PS C:\Slides&gt; python -m http.server 8000
+          PS C:\Slides&gt; start http://localhost:8000
+        </rec-command>
+        <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:24px;">
+          <rec-command label="Bash · deploy">
+            $ npm run build --workspace=fgr
+            $ npx clasp push --force # sube a Apps Script
+          </rec-command>
+          <rec-command label="Sin barra de contexto">
+            &gt; git switch -c feature/card-kit
+            &gt; git push -u origin HEAD
+          </rec-command>
+        </div>
+      </div>
+
+      <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center; border-top:1px solid #E4E7EC; padding-top:24px;">
+        <span style="font-size:20px; color:#475467;">{{ footerText }} · Card Kit</span>
+        <span style="font-size:20px; color:#475467;">07</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="08 Flujo" data-screen-label="Componente 08 · Diagrama de flujo" data-speaker-notes="rec-flow — nodos rombo conectados por flechas Feather. Intermedios en trazo brand sobre relleno #EAF4FB; el último relleno sólido en brand con texto blanco. Atributos: label, steps (separados por barra vertical)." style="background:#FCFCFD; font-family:'Plus Jakarta Sans',sans-serif; color:#101828; display:flex; flex-direction:column; padding:0;">
+    <div style="height:14px; background:linear-gradient(90deg,#00528B 0%,#0069A6 45%,#00A6A6 100%);"></div>
+    <div style="flex:1; display:flex; flex-direction:column; padding:86px 120px 80px;">
+      <p style="margin:0 0 18px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#0069A6;">Componente 08 · Diagrama de flujo</p>
+      <h2 style="margin:0; font-size:48px; font-weight:700; line-height:1.15; letter-spacing:-0.02em;">El proceso, de punta a punta</h2>
+      <p style="margin:20px 0 0; font-size:28px; line-height:1.45; color:#475467; max-width:1150px;">El rombo pasa de acento a estructura. El último nodo es el que cierra.</p>
+
+      <div style="margin-top:52px; display:flex; flex-direction:column; gap:24px;">
+        <rec-flow label="Ciclo de retiro" steps="Solicitud|Coordinación|Retiro|Certificado"></rec-flow>
+        <rec-flow steps="Diagnóstico|Implementación|Medición"></rec-flow>
+      </div>
+
+      <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center; border-top:1px solid #E4E7EC; padding-top:24px;">
+        <span style="font-size:20px; color:#475467;">{{ footerText }} · Card Kit</span>
+        <span style="font-size:20px; color:#475467;">08</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="09 Tabla" data-screen-label="Componente 09 · Tabla" data-speaker-notes="rec-table — header en brand con texto blanco, filas alternadas blanco / #F9FAFB, separadores #E4E7EC, radio 14px con overflow oculto. Datos por atributos columns/rows/align, o con una tabla real en el DOM." style="background:#FCFCFD; font-family:'Plus Jakarta Sans',sans-serif; color:#101828; display:flex; flex-direction:column; padding:0;">
+    <div style="height:14px; background:linear-gradient(90deg,#00528B 0%,#0069A6 45%,#00A6A6 100%);"></div>
+    <div style="flex:1; display:flex; flex-direction:column; padding:86px 120px 80px;">
+      <p style="margin:0 0 18px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#0069A6;">Componente 09 · Tabla</p>
+      <h2 style="margin:0; font-size:48px; font-weight:700; line-height:1.15; letter-spacing:-0.02em;">Datos que se comparan fila a fila</h2>
+      <p style="margin:20px 0 0; font-size:28px; line-height:1.45; color:#475467; max-width:1150px;">Seis filas como máximo. Los números van a la derecha y alineados.</p>
+
+      <div style="margin-top:52px;">
+        <rec-table
+          columns="Material|Volumen|Superficie|Destino"
+          align="left|right|right|left"
+          rows="Cartón y papel | 420 m³ | 780 m² | Reciclaje;
+                Plástico film | 180 m³ | 310 m² | Reciclaje;
+                Madera | 260 m³ | 450 m² | Valorización energética;
+                Metales | 95 m³ | 140 m² | Reciclaje;
+                Mezclados | 329 m³ | 470 m² | Relleno sanitario"></rec-table>
+      </div>
+
+      <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center; border-top:1px solid #E4E7EC; padding-top:24px;">
+        <span style="font-size:20px; color:#475467;">{{ footerText }} · Card Kit</span>
+        <span style="font-size:20px; color:#475467;">09</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="10 Callout" data-screen-label="Componente 10 · Callout" data-speaker-notes="rec-callout — borde izquierdo de 5px en el color de acento, radio 0 en ese lado, ícono Feather, título bold y cuerpo. Variantes: info, warning, error, success. Único componente con fondo teñido." style="background:#FCFCFD; font-family:'Plus Jakarta Sans',sans-serif; color:#101828; display:flex; flex-direction:column; padding:0;">
+    <div style="height:14px; background:linear-gradient(90deg,#00528B 0%,#0069A6 45%,#00A6A6 100%);"></div>
+    <div style="flex:1; display:flex; flex-direction:column; padding:86px 120px 80px;">
+      <p style="margin:0 0 18px; font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#0069A6;">Componente 10 · Callout</p>
+      <h2 style="margin:0; font-size:48px; font-weight:700; line-height:1.15; letter-spacing:-0.02em;">Avisos con jerarquía</h2>
+      <p style="margin:20px 0 0; font-size:28px; line-height:1.45; color:#475467; max-width:1150px;">Uno por slide. Si hay dos, ninguno es urgente.</p>
+
+      <div style="margin-top:52px; display:flex; flex-direction:column; gap:20px;">
+        <rec-callout variant="info" title="Contexto del período" body="Los volúmenes del primer semestre incluyen las tres sucursales nuevas desde marzo."></rec-callout>
+        <rec-callout variant="success" title="Meta cumplida" body="La tasa de valorización llegó a 87%, tres puntos sobre el compromiso del año."></rec-callout>
+        <rec-callout variant="warning" title="Requiere decisión" body="Dos sucursales siguen sin punto limpio habilitado; el retiro se hace en camión aparte."></rec-callout>
+        <rec-callout variant="error" title="Bloqueante" body="Sin la resolución sanitaria no se puede declarar el destino final del material mezclado."></rec-callout>
+      </div>
+
+      <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center; border-top:1px solid #E4E7EC; padding-top:24px;">
+        <span style="font-size:20px; color:#475467;">{{ footerText }} · Card Kit</span>
+        <span style="font-size:20px; color:#475467;">10</span>
+      </div>
+    </div>
+  </section>
+
+</x-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;footerText&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Recylink · 2026&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Marca&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      footerText: this.props.footerText ?? 'Recylink · 2026'
+    };
+  }
+}
+
+</script>
+</body>
+</html>
